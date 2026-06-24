@@ -1,0 +1,9 @@
+[project]
+name = "utils"
+version = "0.1.0"
+description = "Scripts uteis em python para o dia a dia"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pdf2image>=1.17.0",
+]
